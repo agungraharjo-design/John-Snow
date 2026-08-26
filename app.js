@@ -313,6 +313,8 @@
 
   // ---------- Source drawer ----------
   function openSource() {
+    sourceDrawer.removeAttribute("hidden");
+    sourceOverlay.removeAttribute("hidden");
     sourceDrawer.classList.add("is-open");
     sourceOverlay.classList.add("is-visible");
     sourceToggle.setAttribute("aria-expanded", "true");
@@ -321,8 +323,13 @@
   function closeSource() {
     sourceDrawer.classList.remove("is-open");
     sourceOverlay.classList.remove("is-visible");
-    sourceToggle.setAttribute("aria-expanded", "false");
     sourceDrawer.setAttribute("aria-hidden", "true");
+    sourceToggle.setAttribute("aria-expanded", "false");
+    // Re-hide after transition completes
+    setTimeout(() => {
+      sourceDrawer.setAttribute("hidden", "");
+      sourceOverlay.setAttribute("hidden", "");
+    }, 260);
   }
   sourceToggle.addEventListener("click", openSource);
   sourceClose.addEventListener("click", closeSource);
