@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>John Snow — Wabah Broad Street 1854</title>
+  <meta name="description" content="Interactive educational deck on John Snow and the Broad Street cholera outbreak, 1854.">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="deck-header">
+    <div class="deck-brand">
+      <span class="deck-brand-mark" aria-hidden="true">
+        <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="2"/>
+          <circle cx="16" cy="16" r="5" fill="currentColor"/>
+          <circle cx="16" cy="16" r="1.6" fill="#fff"/>
+        </svg>
+      </span>
+      <div class="deck-brand-text">
+        <span class="deck-brand-title">Sejarah epidemiologi: John Snow</span>
+        <span class="deck-brand-sub">Wabah Broad Street 1854</span>
+      </div>
+    </div>
+    <div class="deck-progress" role="status" aria-live="polite">
+      <span class="deck-progress-num"><span id="current-slide">1</span>/<span id="total-slides">5</span></span>
+      <div class="deck-progress-bar" aria-hidden="true">
+        <div id="progress-fill" class="deck-progress-bar-fill"></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="deck-stage" id="deck-stage">
+    <!-- Slide 01 — Orientation -->
+    <section class="slide" id="slide-01" data-slide="1" aria-labelledby="title-01">
+      <img class="slide-image" src="./assets/images/slide-01.png" alt="Slide 1: Wabah Broad Street 1854 menandai lahirnya epidemiologi modern — garis waktu 31 Agu hingga 8 Sep 1854" loading="lazy">
+      <div class="slide-overlay">
+        <div class="timeline" role="list">
+          <button class="timeline-milestone" data-milestone="1" role="listitem" aria-expanded="false" aria-controls="note-1">
+            <span class="timeline-milestone-date">31 Agu 1854</span>
+            <span class="timeline-milestone-label">Kasus meningkat</span>
+          </button>
+          <button class="timeline-milestone" data-milestone="2" role="listitem" aria-expanded="false" aria-controls="note-2">
+            <span class="timeline-milestone-date">3 Sep</span>
+            <span class="timeline-milestone-label">Snow menyelidiki</span>
+          </button>
+          <button class="timeline-milestone" data-milestone="3" role="listitem" aria-expanded="false" aria-controls="note-3">
+            <span class="timeline-milestone-date">7 Sep</span>
+            <span class="timeline-milestone-label">Bukti disampaikan</span>
+          </button>
+          <button class="timeline-milestone" data-milestone="4" role="listitem" aria-expanded="false" aria-controls="note-4">
+            <span class="timeline-milestone-date">8 Sep</span>
+            <span class="timeline-milestone-label">Pegangan pompa dilepas</span>
+          </button>
+        </div>
+        <div id="note-1" class="timeline-note" hidden>
+          <span class="timeline-note-mark" aria-hidden="true">↑</span>
+          <p>Angka kasus mulai melonjak; wabah sudah jelas menyebar di lingkungan sekitar Broad Street.</p>
+        </div>
+        <div id="note-2" class="timeline-note" hidden>
+          <span class="timeline-note-mark" aria-hidden="true">↑</span>
+          <p>Snow memulai penyelidikan lapangan — memetakan kasus, waktu, dan tempat tinggal korban.</p>
+        </div>
+        <div id="note-3" class="timeline-note" hidden>
+          <span class="timeline-note-mark" aria-hidden="true">↑</span>
+          <p>Snow menyampaikan temuannya kepada penjabat paroki; bukti spasial menunjuk pada satu sumber.</p>
+        </div>
+        <div id="note-4" class="timeline-note" hidden>
+          <span class="timeline-note-mark" aria-hidden="true">↑</span>
+          <p>Intervensi kesehatan masyarakat: pegangan pompa Broad Street dilepas, wabah mulai surut.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 02 — Time pattern -->
+    <section class="slide" id="slide-02" data-slide="2" aria-labelledby="title-02">
+      <img class="slide-image" src="./assets/images/slide-02.png" alt="Slide 2: Kurva wabah menunjukkan lonjakan tajam pada 31 Agustus–2 September 1854" loading="lazy">
+      <div class="slide-overlay">
+        <button class="evidence-reveal" id="reveal-02" aria-expanded="false" aria-controls="evidence-02">Reveal Snow's focus</button>
+        <div id="evidence-02" class="evidence-content" hidden>
+          <div class="evidence-card">
+            <span class="evidence-card-mark" aria-hidden="true">▶</span>
+            <p><strong>Snow memfokuskan analisis pada 83 kematian awal</strong> — kematian yang terjadi dalam gelombang utama wabah, bukan kasus lanjutan yang terjadi kemudian.</p>
+          </div>
+        </div>
+        <p class="takeaway-line">Takeaway: waktu kejadian membantu Snow membedakan kasus primer dari penularan lanjut.</p>
+      </div>
+    </section>
+
+    <!-- Slide 03 — Spatial pattern -->
+    <section class="slide" id="slide-03" data-slide="3" aria-labelledby="title-03">
+      <img class="slide-image" src="./assets/images/slide-03.png" alt="Slide 3: Pemetaan kasus mengarah kuat pada pompa Broad Street" loading="lazy">
+      <div class="slide-overlay">
+        <div class="filter-group" role="group" aria-label="Filter kasus berdasarkan penggunaan pompa">
+          <button class="filter-toggle" data-filter="pump-users" aria-pressed="false">Highlight pengguna pompa</button>
+          <button class="filter-toggle" data-filter="probable" aria-pressed="false">Show kemungkinan pengguna</button>
+          <button class="filter-toggle" data-filter="non-users" aria-pressed="false">Show bukan pengguna</button>
+          <button class="filter-toggle" data-filter="reset" aria-pressed="false">Reset</button>
+        </div>
+        <div id="callout-03" class="callout" hidden>
+          <span class="callout-mark" aria-hidden="true">!</span>
+          <p>Kasus yang tinggal lebih dekat ke pompa lain dapat tetap mengambil air dari Broad Street.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 04 — Comparison / natural experiment -->
+    <section class="slide" id="slide-04" data-slide="4" aria-labelledby="title-04">
+      <img class="slide-image" src="./assets/images/slide-04.png" alt="Slide 4: St. James Workhouse menjadi natural experiment yang memperkuat hipotesis Snow" loading="lazy">
+      <div class="slide-overlay">
+        <div class="checkpoint" id="checkpoint-04">
+          <p class="checkpoint-question">Jika penghuni workhouse mengalami risiko yang sama dengan penduduk sekitar, berapa kematian yang Anda perkirakan?</p>
+          <div class="checkpoint-options" role="group" aria-label="Perkiraan kematian">
+            <button class="checkpoint-option" data-predict="<25">&lt; 25</button>
+            <button class="checkpoint-option" data-predict="25–75">25–75</button>
+            <button class="checkpoint-option" data-predict="≈100">≈100</button>
+            <button class="checkpoint-option" data-predict=">150">&gt;150</button>
+          </div>
+          <button class="checkpoint-reveal" id="reveal-04" aria-expanded="false" aria-controls="answer-04">Reveal expected</button>
+          <div id="answer-04" class="checkpoint-answer" hidden>
+            <div class="answer-card">
+              <span class="answer-card-mark" aria-hidden="true">✓</span>
+              <p><strong>Diperkirakan ≈100 kematian</strong> bila risiko sama dengan daerah sekitar. Faktanya hanya <strong>5 kematian diamati</strong> — artinya <strong>≈95 kematian dicegah</strong> oleh akses aman ke air yang tidak terkontaminasi.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 05 — Action and legacy -->
+    <section class="slide" id="slide-05" data-slide="5" aria-labelledby="title-05">
+      <img class="slide-image" src="./assets/images/slide-05.png" alt="Slide 5: Dari hipotesis ke tindakan: Snow membentuk cara kerja epidemiologi" loading="lazy">
+      <div class="slide-overlay">
+        <div class="stepper" id="stepper-05">
+          <div class="stepper-stages" id="stepper-stages">
+            <div class="stepper-stage" data-stage="1">
+              <span class="stepper-num">1</span>
+              <span class="stepper-label">Amati kasus</span>
+            </div>
+            <div class="stepper-stage" data-stage="2">
+              <span class="stepper-num">2</span>
+              <span class="stepper-label">Tentukan waktu</span>
+            </div>
+            <div class="stepper-stage" data-stage="3">
+              <span class="stepper-num">3</span>
+              <span class="stepper-label">Petakan lokasi</span>
+            </div>
+            <div class="stepper-stage" data-stage="4">
+              <span class="stepper-num">4</span>
+              <span class="stepper-label">Wawancarai warga</span>
+            </div>
+            <div class="stepper-stage" data-stage="5">
+              <span class="stepper-num">5</span>
+              <span class="stepper-label">Lakukan intervensi</span>
+            </div>
+          </div>
+          <div class="stepper-controls">
+            <button class="stepper-btn" id="prev-step">Previous step</button>
+            <button class="stepper-btn" id="next-step">Next step</button>
+            <button class="stepper-btn" id="show-all">Show all</button>
+            <button class="stepper-btn" id="reset-step">Reset</button>
+          </div>
+          <div id="stepper-detail" class="stepper-detail" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <nav class="deck-nav" aria-label="Slide navigation">
+    <button class="deck-nav-btn" id="prev-slide" aria-label="Previous slide">&#8592; Previous</button>
+    <button class="deck-nav-btn deck-nav-home" id="home-slide" aria-label="First slide">Home</button>
+    <button class="deck-nav-btn" id="next-slide" aria-label="Next slide">Next &#8594;</button>
+  </nav>
+
+  <footer class="deck-footer">
+    <button class="source-toggle" id="source-toggle" aria-expanded="false" aria-controls="source-drawer">Sources</button>
+    <button class="fullscreen-toggle" id="fullscreen-toggle" aria-label="Toggle fullscreen">Fullscreen</button>
+  </footer>
+
+  <div id="source-drawer" class="source-drawer" hidden>
+    <div class="source-drawer-inner">
+      <h3>Sources</h3>
+      <ul>
+        <li>UCLA Fielding School of Public Health — John Snow site, Investigation of Broad Street Pump Outbreak. <a href="https://epi-snow.ph.ucla.edu/Stream2_BSPoutbreak_d.html" target="_blank" rel="noopener">epi-snow.ph.ucla.edu</a></li>
+        <li>UCLA Fielding School of Public Health — John Snow site, Broad Street Pump Outbreak (overview). <a href="https://epi-snow.ph.ucla.edu/Stream2_BSPoutbreak_a.html" target="_blank" rel="noopener">epi-snow.ph.ucla.edu</a></li>
+        <li>Slide images: locally generated educational slides (1–5), arranged by file name.</li>
+      </ul>
+      <button class="source-close" id="source-close" aria-label="Close sources">Close</button>
+    </div>
+  </div>
+  <div id="source-overlay" class="source-overlay" hidden></div>
+
+  <script src="./deck-data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
